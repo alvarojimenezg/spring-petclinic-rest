@@ -1,6 +1,7 @@
 # ---------- Etapa 0: descarga de dependencias Maven ----------
 FROM maven:3.9-eclipse-temurin-21 AS deps
 WORKDIR /workspace
+ENV MAVEN_CONFIG=""
 
 COPY pom.xml mvnw ./
 COPY .mvn ./.mvn
